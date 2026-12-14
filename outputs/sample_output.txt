@@ -1,0 +1,16 @@
+Sample mock-mode CLI session (illustrative UI transcript)
+
+Multi-Model AI Chat Backend
+Providers: mock, openai, gemini | type 'exit' to quit
+Choose provider: mock
+You: Give me one Python tip.
+Assistant [ok]: Mock response: message received.
+You: 
+Input error: Message cannot be blank.
+You: exit
+Goodbye!
+
+Fixture UI outcomes:
+- valid text: Assistant [ok]: Fixture reply
+- empty text: Assistant [empty]: (empty response)
+- simulated exception: Assistant [error]: Simulated provider failure (fixture).

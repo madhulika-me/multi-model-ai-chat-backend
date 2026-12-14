@@ -1,0 +1,10 @@
+Test,Expected behavior,Actual behavior,Execution mode,Status
+T01,Unknown provider and blank or oversized prompts are rejected.,Unknown provider rejected; blank and 2001-character prompts rejected.,mock,PASS
+T02,Two separate histories remain isolated and capped at five turns.,Conversation A retained its latest 5 turns (10 messages); Conversation B remained separate.,mock,PASS
+T03,A simulated provider failure is visible and credentials remain outside source.,Exception fixture returned normalized error status; no credential values are stored in source or fixtures.,mock,PASS
+T04,Missing OpenAI credentials fail locally before network access.,Missing-key configuration raised a local ConfigurationError stating no network request was made.,mock,PASS
+T05,Valid text empty text and exception fixtures produce normalized UI statuses.,Valid fixture returned ok; empty fixture returned empty; exception fixture returned error.,mock,PASS
+T06,Three async chunks combine and interrupted stream is reported.,Three chunks combined as 'Hello, world!'; interruption raised ConnectionError.,mock,PASS
+T07,Only first tool call is dispatched and unknown tool name is rejected.,Only the first valid tool call was dispatched; unknown tool name raised ValueError.,mock,PASS
+T08,401 429 and 503 errors are classified.,401 advised credential correction; 429 advised backoff; 503 advised retry later.,mock,PASS
+T09,Usage estimate is labelled hypothetical.,Usage output included the explicit hypothetical-pricing note.,mock,PASS

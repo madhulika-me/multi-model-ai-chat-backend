@@ -1,0 +1,5 @@
+Multi-Model AI Chat Backend
+Providers: mock, openai, gemini | type 'exit' to quit
+Choose provider: You: Assistant [ok]: Mock response: message received.
+You: Input error: Message cannot be blank.
+You: Goodbye!

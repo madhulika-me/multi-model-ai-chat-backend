@@ -1,0 +1,5 @@
+{
+  "valid_text": {"prompt": "Explain a binary tree in one sentence.", "response": "A binary tree is a tree in which each node has at most two children."},
+  "empty_text": {"prompt": "__EMPTY__", "response": ""},
+  "exception": {"prompt": "__RAISE__", "error": "Simulated provider failure (fixture)."}
+}
